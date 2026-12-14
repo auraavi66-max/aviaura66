@@ -1,0 +1,9 @@
+.installTray{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;font-size:14px;color:#415d7e}
+.installTray button{color:#114ba2;border:1px solid #c4dcfb;background:white;padding:10px 14px;flex-shrink:0}
+#offlineState.ready{color:#007654}
+#installGuide{color:#113056;background:#fff;border:none;border-radius:20px;width:min(92%,450px);max-height:85vh;overflow:auto;padding:24px;box-shadow:0 20px 80px #00143730}
+#installGuide::backdrop{background:#07173388}
+.dismissGuide{float:right;font-size:23px;padding:4px 14px}
+#installHint{color:#124b94}
+@media(max-width:500px){.installTray{font-size:12px}.installTray button{font-size:13px}}
+@media(display-mode:standalone){#installBtn{display:none}}

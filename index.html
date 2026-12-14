@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <meta charset=utf-8>
+  <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f8fe">
+  <title>AviAura66 • Study library</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/192.png">
+  <link rel="apple-touch-icon" href="./icons/apple.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="AviAura66">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="./install.css">
+</head>
+<body>
+
+
+<header><div><strong><svg viewBox="0 0 40 36"><path fill="#1365ef" d="M0 33L20 2h8L9 33ZM15 33l9-14 5 7-5 7Z"/><path fill="#04a4bd" d="M26 15l4-7 10 25h-8Z"/></svg>AviAura<span>66</span></strong><small>B1.1 + B2 / FREE</small>
+<nav>
+<button onclick="home()">Study desk
+</button>
+<button onclick="exams()">Exams
+</button>
+<button onclick="review()">Mistakes
+</button>
+</nav></div>
+</header>
+
+<main><aside class="installTray"><span id="offlineState" role="status">AviAura66 · Study anywhere</span><button id="installBtn">Install app ↓</button></aside>
+<dialog id="installGuide"><button class="dismissGuide" aria-label="Close">×</button>
+<small>AVIAURA66 / MOBILE</small><h2>Study from your home screen</h2>
+<p id="installHint"></p>
+<p><b>iPhone &amp; iPad</b><br>Open this link in Safari. Tap Share → Add to Home Screen. Enable Open as Web App if shown, then tap Add.</p>
+<p><b>Android</b><br>Open this link in Chrome. Tap ⋮ → Add to Home screen → Install.</p>
+<p><b>Laptop</b><br>Use the install icon in Chrome or Edge if available.</p>
+<p>Launch once online and wait for “Offline ready”. Scores and notes progress stay on this device and browser. Clearing site data removes them.</p></dialog>
+<div id="app"></div>
+<footer>
+<button onclick="legal()">Legal &amp; sources
+</button><p>Free independent study aid. No EASA or Part-147 endorsement. No official exam, qualification or maintenance instructions.</p><a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-585" target="_blank" rel="noopener">EASA module matrix ↗</a> · Introductory practice only · Original practice questions · No official exam affiliation<br><span id="status">Progress saved in this browser only.</span>
+</footer>
+</main>
+
+    <!-- Classic scripts share state. Load in this order, including when opened offline. -->
+    <script src="modules.js"></script>
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+    <script src="animations.js"></script>
+    <script src="lessons.js"></script>
+    <script src="notebook.js"></script>
+    <script src="geometry.js"></script>
+    <script src="calculators.js"></script>
+    <script src="practice.js"></script>
+    <script src="pdf-fonts.js"></script>
+    <script src="pdf.js"></script>
+    <script src="exams.js"></script>
+    <script>home();</script>
+    <script src="install.js"></script>
+</body>
+</html>
